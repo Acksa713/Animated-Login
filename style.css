@@ -1,0 +1,268 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+
+    height: 100vh;
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* Snow Forest Background */
+    background:
+    linear-gradient(rgba(0,0,0,0.45),
+    rgba(0,0,0,0.45)),
+
+    url("https://images.unsplash.com/photo-1511497584788-876760111969?q=80&w=2070&auto=format&fit=crop");
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* Snow Container */
+#snow-container{
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    overflow: hidden;
+    z-index: 1;
+}
+
+/* Snowflakes */
+.snow{
+    position: absolute;
+    top: -10px;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.9;
+    animation: snowfall linear infinite;
+}
+
+/* Snow Animation */
+@keyframes snowfall{
+
+    0%{
+        transform: translateY(-10px)
+        translateX(0px);
+    }
+
+    50%{
+        transform: translateY(50vh)
+        translateX(20px);
+    }
+
+    100%{
+        transform: translateY(110vh)
+        translateX(-20px);
+    }
+}
+
+/* Login Box */
+.login-box{
+    position: relative;
+    z-index: 10;
+
+    width: 400px;
+
+    padding: 40px;
+
+    border-radius: 25px;
+
+    background: rgba(255,255,255,0.1);
+
+    backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+}
+
+/* Heading */
+.login-box h2{
+    text-align: center;
+
+    margin-bottom: 30px;
+
+    color: #eaf6ff;
+
+    font-size: 34px;
+
+    letter-spacing: 2px;
+}
+
+/* Input Group */
+.input-group{
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.input-group input{
+
+    width: 100%;
+
+    padding: 14px 45px 14px 15px;
+
+    border: none;
+
+    outline: none;
+
+    border-radius: 30px;
+
+    background: rgba(255,255,255,0.15);
+
+    color: white;
+
+    font-size: 15px;
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    transition: 0.3s;
+}
+
+.input-group input:focus{
+    border-color: #9adfff;
+
+    box-shadow: 0 0 15px rgba(154,223,255,0.6);
+}
+
+.input-group input::placeholder{
+    color: rgba(255,255,255,0.7);
+}
+
+/* Icons */
+.input-icon{
+    position: absolute;
+
+    right: 15px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #dff6ff;
+}
+
+/* Forgot Password */
+.forget-password{
+    text-align: right;
+    margin-bottom: 25px;
+}
+
+.forget-password a{
+    color: #dff6ff;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.forget-password a:hover{
+    text-decoration: underline;
+}
+
+/* Login Button */
+.login-btn{
+
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background: linear-gradient(90deg,
+    #8ed6ff,
+    #5aa9e6);
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.login-btn:hover{
+    transform: translateY(-3px);
+
+    box-shadow: 0 10px 25px rgba(90,169,230,0.5);
+}
+
+/* Social Login */
+.social-login{
+    text-align: center;
+    margin-top: 25px;
+}
+
+.social-login p{
+    color: #eaf6ff;
+    margin-bottom: 15px;
+}
+
+.social-icons{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* Social Icons */
+.social-icon{
+
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.facebook{
+    background: #3b5998;
+}
+
+.twitter{
+    background: #111;
+}
+
+.google{
+    background: #db4437;
+}
+
+.social-icon:hover{
+    transform: scale(1.1)
+    translateY(-5px);
+}
+
+/* Signup */
+.signup-link{
+    text-align: center;
+    margin-top: 25px;
+}
+
+.signup-link a{
+    color: #9adfff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.signup-link a:hover{
+    text-decoration: underline;
+}

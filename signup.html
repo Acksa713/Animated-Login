@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+
+            height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-family: Arial, sans-serif;
+
+            background:
+            linear-gradient(rgba(0,0,0,0.5),
+            rgba(0,0,0,0.5)),
+
+            url("https://images.unsplash.com/photo-1511497584788-876760111969?q=80&w=2070&auto=format&fit=crop");
+
+            background-size: cover;
+            background-position: center;
+
+            overflow: hidden;
+        }
+
+        .signup-box{
+
+            width: 420px;
+
+            padding: 40px;
+
+            border-radius: 25px;
+
+            background: rgba(255,255,255,0.1);
+
+            backdrop-filter: blur(12px);
+
+            border: 1px solid rgba(255,255,255,0.2);
+
+            box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+
+            color: white;
+        }
+
+        .signup-box h2{
+
+            text-align: center;
+
+            margin-bottom: 30px;
+
+            color: #eaf6ff;
+
+            font-size: 32px;
+
+            letter-spacing: 2px;
+        }
+
+        .input-group{
+            position: relative;
+            margin-bottom: 22px;
+        }
+
+        .input-group input{
+
+            width: 100%;
+
+            padding: 14px 45px 14px 15px;
+
+            border-radius: 30px;
+
+            border: none;
+
+            outline: none;
+
+            background: rgba(255,255,255,0.15);
+
+            border: 1px solid rgba(255,255,255,0.2);
+
+            color: white;
+
+            font-size: 15px;
+
+            transition: 0.3s;
+        }
+
+        .input-group input:focus{
+
+            border-color: #9adfff;
+
+            box-shadow: 0 0 15px rgba(154,223,255,0.6);
+        }
+
+        .input-group input::placeholder{
+            color: rgba(255,255,255,0.7);
+        }
+
+        .input-icon{
+
+            position: absolute;
+
+            right: 15px;
+
+            top: 50%;
+
+            transform: translateY(-50%);
+
+            color: #dff6ff;
+        }
+
+        .signup-btn{
+
+            width: 100%;
+
+            padding: 14px;
+
+            border: none;
+
+            border-radius: 30px;
+
+            background: linear-gradient(
+            90deg,
+            #8ed6ff,
+            #5aa9e6
+            );
+
+            color: white;
+
+            font-size: 16px;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+            transition: 0.3s;
+        }
+
+        .signup-btn:hover{
+
+            transform: translateY(-3px);
+
+            box-shadow: 0 10px 25px rgba(90,169,230,0.5);
+        }
+
+        .login-link{
+
+            text-align: center;
+
+            margin-top: 25px;
+        }
+
+        .login-link a{
+
+            color: #9adfff;
+
+            text-decoration: none;
+
+            font-weight: bold;
+        }
+
+        .login-link a:hover{
+            text-decoration: underline;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="signup-box">
+
+        <h2>Create Account</h2>
+
+        <form>
+
+            <div class="input-group">
+
+                <input
+                type="text"
+                placeholder="Full Name"
+                required>
+
+                <span class="input-icon">
+                    <i class="fa-solid fa-user"></i>
+                </span>
+
+            </div>
+
+            <div class="input-group">
+
+                <input
+                type="email"
+                placeholder="Email"
+                required>
+
+                <span class="input-icon">
+                    <i class="fa-solid fa-envelope"></i>
+                </span>
+
+            </div>
+
+            <div class="input-group">
+
+                <input
+                type="password"
+                placeholder="Password"
+                required>
+
+                <span class="input-icon">
+                    <i class="fa-solid fa-lock"></i>
+                </span>
+
+            </div>
+
+            <div class="input-group">
+
+                <input
+                type="password"
+                placeholder="Confirm Password"
+                required>
+
+                <span class="input-icon">
+                    <i class="fa-solid fa-lock"></i>
+                </span>
+
+            </div>
+
+            <button
+            type="submit"
+            class="signup-btn">
+
+                SIGN UP
+
+            </button>
+
+        </form>
+
+        <div class="login-link">
+
+            <a href="index.html">
+                Back to Login
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
